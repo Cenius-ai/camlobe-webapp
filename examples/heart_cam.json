@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "name": "Heart cam",
+  "base_radius_mm": 30.0,
+  "lift_mm": 10.0,
+  "roller_radius_mm": null,
+  "segments": [
+    { "kind": "dwell", "angle_deg": 90 },
+    { "kind": "rise", "angle_deg": 90, "law": "simple_harmonic" },
+    { "kind": "return", "angle_deg": 90, "law": "cycloidal" },
+    { "kind": "dwell", "angle_deg": 90 }
+  ]
+}

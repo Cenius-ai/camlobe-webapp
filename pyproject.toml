@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "camlobe"
+version = "1.0.0"
+description = "Radial cam profile plotter, follower displacement table, and dwell/rise segment editor"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+dependencies = []
+
+[project.scripts]
+camlobe = "camlobe:main"
+
+[tool.setuptools]
+py-modules = ["camlobe"]
+
+[tool.setuptools.package-data]
+camlobe = ["examples/*.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

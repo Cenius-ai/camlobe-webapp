@@ -1,0 +1,8 @@
+# CamLobe runtime dependencies.
+#
+# CamLobe is deliberately standard-library only: there is nothing to install for
+# the tool itself. `pip install -r requirements.txt` is a no-op and is kept so the
+# usual install command works unchanged.
+#
+# The test suite needs pytest (already present in most Python 3.9+ images):
+#   pip install pytest
