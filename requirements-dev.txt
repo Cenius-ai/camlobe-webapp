@@ -1,0 +1,3 @@
+# Test-only dependency. CamLobe itself needs nothing beyond the standard library.
+# Any modern pytest (8.x or 9.x) runs the suite offline.
+pytest>=8.0
